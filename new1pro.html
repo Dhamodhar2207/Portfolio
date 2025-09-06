@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Dhamodhar — Portfolio</title>
+
+  <!-- Fonts & icons -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css"/>
+  <link rel="icon" href="assets/profile.jpg">
+</head>
+<body>
+  <!-- NAV -->
+  <header class="navbar">
+    <a class="brand" href="#home">
+      <span class="brand-logo">DG</span>
+      <span class="brand-text">Dhamodhar</span>
+    </a>
+    <nav>
+      <ul class="nav">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#videos">Videos</a></li>
+        <li><a href="#resume">Resume</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <main id="home" class="hero">
+    <div class="hero-text">
+      <p class="eyebrow">B.Tech CSE — Data Science</p>
+      <h1>Hi, I'm <span class="accent">Dhamodhar</span> 👋</h1>
+      <p class="lead">
+        Passionate about building data-driven solutions and clean UIs.  
+        I enjoy computer vision, analytics and automations.
+      </p>
+
+      <div class="ctas">
+        <a class="btn primary" href="#projects">See Projects</a>
+        <a class="btn outline" href="Resume dhamu.pdf" download>Download Resume</a>
+      </div>
+    </div>
+
+    <div class="hero-media">
+      <div class="photo-wrap">
+        <img src="me.jpg" alt="Dhamodhar portrait"/>
+      </div>
+    </div>
+  </main>
+
+  <!-- ABOUT -->
+  <section id="about" class="section">
+    <div class="container two-col">
+      <div>
+        <h2>About</h2>
+        <p>
+         Pre-final year B-Tech Computer Science & Engineering student specializing in Data Science and Software Development. 
+Proficient in Python, Java, C++, SQL, Tableau, and Power BI with hands-on experience in machine learning, predictive 
+analytics, and data visualization. Strong foundation in algorithms, database management, and cloud-based tools. 
+Adept at problem-solving, debugging, and delivering results in team-based,independent projects and decisive problem-solver.  
+          I love turning raw data into insights and end-to-end products.
+        </p>
+        <ul class="badges">
+          <li>Computer Vision</li><li>Analytics</li><li>Dashboards</li><li>Automation</li>
+        </ul>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <h3>Education</h3>
+          <p>Lamrin Tech Skills University (2023–2027)</p>
+          <p>12th – 92.4% | 10th – 100%</p>
+        </article>
+        <article class="card">
+          <h3>What I'm Exploring</h3>
+          <p>Deep learning for image captioning, and real-time analytics with Python + SQL + Power BI.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="section alt">
+    <div class="container">
+      <h2>Skills</h2>
+      <ul class="pill-list">
+        <li>Python</li><li>C++</li><li>Java</li><li>HTML</li><li>CSS</li><li>JavaScript</li>
+        <li>SQL</li><li>NoSQL</li><li>Linux</li><li>Power BI</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="section">
+    <div class="container">
+      <h2>Projects</h2>
+      <div class="grid">
+        <article class="card project">
+          <h3>Image Caption Generator</h3>
+          <p>Produces natural-language descriptions of images.</p>
+        </article>
+        <article class="card project">
+          <h3>Farmer Products Smart Marketing</h3>
+          <p>Market insights and fair pricing for farmers.</p>
+        </article>
+        <article class="card project">
+          <h3>Smart Maintenance System for Predictive Asset Management</h3>
+          <p>predect the mechine failures based on the sensors data.</p>
+        </article>
+        <article class="card project">
+          <h3>Attendance Automation</h3>
+          <p>Face-recognition attendance system.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIDEOS -->
+  <section id="videos" class="section alt">
+    <div class="container">
+      <h2>Project Videos</h2>
+      <p class="muted">Manually add YouTube iframes or .mp4 videos here.</p>
+        <h3> POWER BI projects</h3>
+      <div class="grid videos">
+        <!-- Example YouTube embed -->
+         <iframe src="Screen Recording 2025-02-11 224328.mp4"
+            title="Sample Project Video" allowfullscreen></iframe>
+        <div class="card">
+          <iframe src="Screen Recording 2025-02-19 214406.mp4"
+            title="Sample Project Video" allowfullscreen></iframe>
+        </div>
+        <div class="card">
+          <iframe src="Screen Recording 2025-02-19 204421.mp4"
+            title="Sample Project Video" allowfullscreen></iframe>
+        </div>
+        
+
+        <!-- Example MP4 embed -->
+        <div class="card">
+          <video controls>
+            <source src="assets/sample.mp4" type="video/mp4">
+          </video>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESUME -->
+  <section id="resume" class="section">
+    <div class="container two-col">
+      <div>
+        <h2>Resume</h2>
+        <p>Download my full resume or view inline.</p>
+        <a class="btn primary" href="Resume dhamu.pdf" download>Download</a>
+      </div>
+      <div class="card">
+        <embed src="Resume dhamu.pdf" type="application/pdf" class="resume-embed"/>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section alt">
+    <div class="container two-col">
+      <div>
+        <h2>Contact</h2>
+        <p>Email: <a href="mailto:dhamodhar6143@gmail.com">dhamodhar6143@gmail.com</a></p>
+        <p>Phone: <a href="tel:+916301277048">+91 63012 77048</a></p>
+        <p>LinkedIn: <a href="https://www.linkedin.com/in/dhamodhar-ganganipalli-9b6a262b9" target="_blank">Profile</a></p>
+        <p>Instagram: <a href="https://instagram.com/dhamodhar6143" target="_blank">Profile</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <p>© 2025 Ganganipalli Dhamodhar</p>
+    </div>
+  </footer>
+</body>
+</html>
